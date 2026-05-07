@@ -1,0 +1,125 @@
+/* Contenedor de la Sección */
+.featured-section {
+  padding: 2.5rem 0;
+}
+
+.featured-grid {
+  display: grid;
+  gap: 1.5rem; /* gap-6 */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+  .featured-grid {
+    grid-template-columns: repeat(3, 1fr); /* lg:grid-cols-3 */
+  }
+}
+
+/* Base de las Tarjetas */
+.featured-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem; /* rounded-4xl */
+  padding: 2rem;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* shadow-xl */
+}
+
+/* Capa oscura sobre la imagen */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(2, 6, 23, 0.3); /* bg-slate-950/30 */
+  z-index: 1;
+}
+
+/* Contenido de la Tarjeta */
+.card-content {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.text-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* space-y-2 */
+}
+
+/* Tipografía */
+.tagline {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: rgba(241, 245, 249, 0.8); /* text-slate-100/80 */
+}
+
+.main-value {
+  font-size: 3rem; /* text-5xl */
+  font-weight: 900; /* font-black */
+  margin: 0;
+}
+
+.main-title {
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: 900;
+}
+
+.sub-text {
+  font-size: 1rem;
+  color: rgba(241, 245, 249, 0.9);
+}
+
+.old-price {
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: line-through;
+  color: #e2e8f0; /* text-slate-200 */
+}
+
+.footer-text {
+  font-size: 0.875rem;
+  color: rgba(241, 245, 249, 0.8);
+}
+
+/* Botón */
+.btn-card {
+  width: fit-content;
+  background-color: #f97316; /* bg-orange-500 */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+}
+
+.btn-card:hover {
+  background-color: #ea580c; /* hover:bg-orange-600 */
+}
+
+/* Imágenes de fondo específicas */
+.card-bg-1 {
+  background-image: url('https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&w=900&q=80');
+}
+
+.card-bg-2 {
+  background-image: url('https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=900&q=80');
+}
+
+.card-bg-3 {
+  background-image: url('https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=900&q=80');
+}

@@ -1,0 +1,140 @@
+/* Contenedor General */
+.hero-section {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-section {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
+
+/* Columna de Texto */
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Badge 15% */
+.discount-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: #ffedd5; /* orange-100 */
+  color: #c2410c; /* orange-700 */
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.badge-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  width: 2rem;
+  background-color: #f97316; /* orange-500 */
+  color: white;
+  border-radius: 50%;
+}
+
+/* Tipografía */
+.text-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.main-title {
+  max-width: 48rem;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #0f172a; /* slate-950 */
+  line-height: 1;
+}
+
+@media (min-width: 640px) {
+  .main-title {
+    font-size: 3.75rem;
+  }
+}
+
+.description {
+  max-width: 36rem;
+  color: #475569; /* slate-600 */
+  line-height: 2rem;
+  font-size: 1rem;
+}
+
+/* Botón */
+.btn-shop {
+  background-color: #f97316;
+  color: white;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .btn-shop {
+    width: auto;
+  }
+}
+
+.btn-shop:hover {
+  background-color: #ea580c;
+}
+
+/* Lado de la Imagen */
+.image-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blur-effect {
+  position: absolute;
+  right: -2rem;
+  top: 2.5rem;
+  height: 18rem;
+  width: 18rem;
+  background-color: #ffedd5;
+  filter: blur(64px);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.image-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem;
+  background-color: #0f172a;
+  box-shadow: 0 80px 120px -60px rgba(15, 23, 42, 0.45);
+}
+
+.hero-img {
+  width: 100%;
+  height: 32.5rem;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+@media (min-width: 640px) {
+  .hero-img {
+    height: 35rem;
+  }
+}
